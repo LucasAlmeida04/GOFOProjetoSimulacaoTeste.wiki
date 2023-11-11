@@ -1,4 +1,6 @@
-## Projeto de Simulação e Teste de Software
+## Equipe
 
-
-![image](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/assets/100705918/04965ce9-efd3-4cae-861d-3707ecf5775c)
+Lucas F. Almeida RA: 22.120.081-9
+Patrick Mautari RA: 22.218.012-7
+Enzo Pellegrini RA: 22.120.077-7
+Lucas Marques RA: 22.120.066-0
