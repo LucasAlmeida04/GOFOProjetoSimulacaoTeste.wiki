@@ -1,1 +1,1 @@
-a
+![img](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/blob/master/GOFO%20State%20Machine/GOFO%20State%20Chart.png)
