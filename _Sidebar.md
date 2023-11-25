@@ -12,17 +12,17 @@
 * [Protótipos](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Prot%C3%B3tipos)
 
 **Especificações**
-* [Especificações dos Casos de Uso](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso)
+* [Especificações dos Casos de Uso](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especifica%C3%A7%C3%B5es-dos-Casos-de-Uso) FALTA FAZER
 
 **Diagramas de Sequência**
 * [Diagramas de Sequência](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagramas-de-Sequ%C3%AAncia) SEPARAR TOPICOS EM PAGINAS
 * [Add Playground]()
 * [Booking]()
 * [Create Team]()
-* (Register)()
+* [Register]()
 
 **Diagrama de Estados**
-* [Diagrama de Estados](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Estados)
+* [For the Playground object:](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Estados)
 
 **Diagrama de Atividades**
 * [Diagrama de Atividades](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Atividades) FALTA FAZER
