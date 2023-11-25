@@ -22,7 +22,7 @@
 * [Register]()
 
 **Diagrama de Estados**
-* [For the Playground object:](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Estados)
+* [For the Playground object](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Estados)
 
 **Diagrama de Atividades**
 * [Diagrama de Atividades](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Atividades) FALTA FAZER
