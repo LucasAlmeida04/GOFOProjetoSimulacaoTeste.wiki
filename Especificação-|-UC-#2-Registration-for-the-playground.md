@@ -7,7 +7,6 @@
 | **Post condition** | Playground information page |
 | **Acceptance Criteria** | **Given** playground owner on the create playground page. **When** he fill in the “location” and “available hours” and “price per hour” and another fields and he click the Send request to admin button. **Then** the system will send request to admin and create playground |
 
-
 ## Normal Scenario 
 
 | **Actor Action** | **System Response** |
@@ -18,7 +17,6 @@
 | 7- Enter the price per hour | 8- system save the data until the verification |
 | 9- Enter the cancellation period | 10- system save the data until the verification |
 | 11- click send request to admin  | 11- system save the data and create playground |
-
 
 ## Exceptional Scenario
 
