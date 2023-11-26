@@ -8,6 +8,7 @@
 | **Acceptance Criteria** | **Given** Player can do cancel booking page and destroy it or cancel his team favorite. **When** he press of cancel the booking button. **Then** the system will remove the booking and make this slot is available again |
 
 
+
 ## Normal Scenario 
 
 | **Actor Action** | **System Response** |
