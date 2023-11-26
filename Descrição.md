@@ -1,13 +1,13 @@
-##Introduction 
+## Introduction 
 
 This document describes the initial requirements of the project developed during CS251: Introduction to Software Engineering, Winter 2021 at Faculty of Computers and Artificial Intelligence. This project will span assignments 3, 4 and 5. This is the initial description received from the client. It might not be complete or unclear. Your job is to ensure full understanding of what the client wants. You can use questions, interviews, or other means to collect information from the client.
 
-##The Motivation for This Project 
+## The Motivation for This Project 
 
 Thursday night is a good day to play football with friends, right? You called your friends Zyad and Mina to call the gang and book two hours at any playground near to you. They searched more than one playground to find the best one that is the nearest, most affordable and of course available at the time you need. 
 Zyad and Mina failed to do the booking, so they called Yusuf Usama and Ahmed Ali to help search in their areas. They all failed to find a booking at the needed hours because it is such a busy day. You all spent a lot of time, transportation cost and effort to go to all these playgrounds or call the owners. Frustrated with this scenario that happens often, the group got a brilliant idea. They decided to build a system for booking playing hours in football playgrounds. This is going to be a very cool application. The initial set of requirements they have is below.
 
-##Project Description v1.0
+## Project Description v1.0
 
 Our system is a booking system for football playgrounds. It serves the players and playground owners as well. An administrator oversees the overall operations of the system and ensures that no fraud takes place. Anyone can register himself on the system and create a profile. He can see the playgrounds near to him or in a specific area or all of them. 
 **Playground owner**. This is the person who wants to register his playground. He first registers himself on the system and creates a profile like any user, with his name, ID and password, email, phone and default location. Then he requests registering a playground and adds its name, its location, its size, the available hours, the price per hour and the cancellation period. A playground is not active until approved by the administrator who may check if information given is true.
