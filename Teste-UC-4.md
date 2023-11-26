@@ -16,7 +16,7 @@
 
 # Fluxo de exceção
 
-| **Count** | 001 |
+| **Count** | 002 |
 ---- | ----
 | **Criticidade** | Alta |
 | **Objetos de Teste:** | Aplicação |
