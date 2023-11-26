@@ -13,7 +13,7 @@
 | **Actor Action** | **System Response** |
 ---- | ----
 | 1- The player write the id and the password | 2-the system check the id and the password |
-| 3- -the player send the money of the booking | 4-the system check the amount of money and sent it the playground owner account |
+| 3- the player send the money of the booking | 4-the system check the amount of money and sent it the playground owner account |
 
 
 ## Exceptional Scenario
