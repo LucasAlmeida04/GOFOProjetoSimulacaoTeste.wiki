@@ -19,7 +19,7 @@
 * [Especificação | UC #5 ewallet](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%235-ewallet)
 * [Especificação | UC #6 Search For Playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%236-Search-For-Playground)
 * [Especificação | UC #7 Reporting](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%237-Reporting)
-* [Especificação | UC #7 Reporting](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%237-Reporting)
+* [Especificação | UC #7 Create Team](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%237-Create-Team)
 
 **Diagramas de Sequência**
 * [Diagramas de Sequência](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagramas-de-Sequ%C3%AAncia) SEPARAR TOPICOS EM PAGINAS
