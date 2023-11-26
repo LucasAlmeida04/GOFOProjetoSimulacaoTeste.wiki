@@ -30,3 +30,5 @@
 
 **Diagrama de Estados**
 * [For the Playground object](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Estados)
+
+**Testes de casos de uso**
