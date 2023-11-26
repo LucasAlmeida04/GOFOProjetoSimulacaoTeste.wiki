@@ -2,6 +2,9 @@
 |-------------|-------------|-------------|
 |**Cenário 2**  | Fluxo principal  | Fluxo exceção  |
 
+
+# Fluxo Principal
+
 | **Count** | 001 |
 ---- | ----
 | **Criticidade** | Alta |
@@ -11,6 +14,8 @@
 | **Procedimento:** | 1. Entrar na tela de registro > 2. Inserir um valor válido para campo "User Name" > 3.  Inserir um valor válido para campo "Password" > 4. Inserir um valor válido para campo "E-mail" > 5. Inserir um valor válido para o campo "Phone Number" > 6. Selecionar entre as opções "Player" ou "Playground Owner" no campo "Role. > 7. Clicar no botão "Continue" |
 | **Resultado Esperado:** | Cadastro do usuário seja criado com sucesso |
 | **Resultado Obtido:** | Cadastro do usuário criado com sucesso |
+
+# Fluxo Exceção
 
 | **Count** | 002 |
 ---- | ----
