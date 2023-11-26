@@ -2,12 +2,21 @@
 |-------------|-------------|-------------|
 |**Cenário 2**  | Fluxo principal  | Fluxo exceção  |
 
+# Tabela de decisão
+
+| **ID** | 1 | 2 |
+|-------------|-------------|-------------|
+|**Admin response**  | Resolvido    | Nao resolvido |
+|**Send**  | Submit  | Submit    |
+|**Pós condição**  |  Problema resolvido  | Problema não resolvido e playground deletado  |
+
 # Fluxo Principal
 
 | **Count** | 001 |
 ---- | ----
 | **Criticidade** | Baixa |
-| **Objetos de Teste:** | Aplicação |
+| **Localizacao:** | Aplicação |
+| **Objetos de Teste:** |  Reportar problema |
 | **Casos de Teste:** | Reportar problema que pode ser resolvido |
 | **Pré-Condição:** | Estar logado e conta criada com a role "Player" |
 | **Procedimento:** |1. Acessar a tela "Playground Reporting" > 2. Clicar no campo "Enter Your Problem Here". > 3. Digita o problema encontrado. > 4. Clica no botão "Send". |
@@ -16,7 +25,8 @@
 | **Count** | 002 |
 ---- | ----
 | **Criticidade** | Baixa |
-| **Objetos de Teste:** | Aplicação |
+| **Localizacao:** | Aplicação |
+| **Objetos de Teste:** |  Reportar problema |
 | **Casos de Teste:** | Reportar problema que não pode ser resolvido |
 | **Pré-Condição:** | Estar logado e conta criada com a role "Player" |
 | **Procedimento:** |1. Acessar a tela "Playground Reporting" > 2. Clicar no campo "Enter Your Problem Here". > 3. Digita o problema encontrado. > 4. Clica no botão "Send". |
