@@ -9,7 +9,7 @@
 ---- | ----
 | **Criticidade** | Alta |
 | **Objetos de Teste:** | Aplicação |
-| **Casos de Teste:** | Registro de usuário |
+| **Casos de Teste:** | Registro de usuário com dados incorretos |
 | **Pré-Condição:** | - |
 | **Procedimento:** | 1. Entrar na tela de registro > 2. Inserir um valor válido para campo "User Name" > 3.  Inserir um valor válido para campo "Password" > 4. Inserir um valor válido para campo "E-mail" > 5. Inserir um valor válido para o campo "Phone Number" > 6. Selecionar entre as opções "Player" ou "Playground Owner" no campo "Role. > 7. Clicar no botão "Continue" |
 | **Resultado Esperado:** | Cadastro do usuário seja criado com sucesso |
