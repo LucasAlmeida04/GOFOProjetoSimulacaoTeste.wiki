@@ -12,7 +12,8 @@
 * [Protótipos](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Prot%C3%B3tipos)
 
 **Especificações**
-* [Especificação | UC #1 Registration for the users](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-UC-%231-%7C-Registration-for-the-users) 
+* [Especificação | UC #1 Registration for the users](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-UC-%231-%7C-Registration-for-the-users)
+* [Especificação UC #2 | Registration for the playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-UC-%232-%7C-Registration-for-the-playground) 
 
 **Diagramas de Sequência**
 * [Diagramas de Sequência](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagramas-de-Sequ%C3%AAncia) SEPARAR TOPICOS EM PAGINAS
