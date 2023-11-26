@@ -21,7 +21,7 @@
 ---- | ----
 | **Criticidade** | Alta |
 | **Objetos de Teste:** | Aplicação |
-| **Casos de Teste:** | Cadastro de playground |
+| **Casos de Teste:** | Cadastro de playground com dados incorretos |
 | **Pré-Condição:** | Conta criada com o role "Playground Owner" |
 | **Procedimento:** | 1. Entrar na tela de cadastro de playground> 2. Inserir um valor válido para campo o "User Name" > 3. Inserir um valor inválido para o campo "Phone Number" > 4. Inserir um valor válido para o campo "Price per Hour" > 5. Inserir um valor válido para o campo "Size" > 6. Inserir a localização no campo "Place" > 7. Inserir valor válido no campo "Available Slots" > 8. Clicar no botão "Send request to admin" |
 | **Resultado Esperado:** | Requisição de cadastro de playground não seja enviado ao admin e aviso de erro ao usuário |
