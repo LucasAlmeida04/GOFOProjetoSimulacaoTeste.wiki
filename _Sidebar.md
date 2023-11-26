@@ -12,7 +12,7 @@
 * [Protótipos](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Prot%C3%B3tipos)
 
 **Especificações (Disponíveis na documentação)**
-* [Especificação | UC #1 Registration for the users](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-UC-%231-%7C-Registration-for-the-users)
+* [Especificação | UC #1 Registration for the users](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%231-Registration-for-the-users)
 * [Especificação | UC #2 Registration for the playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%232-Registration-for-the-playground) 
 * [Especificação | UC #3 Cancel booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%233-Cancel-booking)
 * [Especificação | UC #4 booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%234-booking)
