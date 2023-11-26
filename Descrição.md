@@ -1,7 +1,3 @@
-## Introduction 
-
-This document describes the initial requirements of the project developed during CS251: Introduction to Software Engineering, Winter 2021 at Faculty of Computers and Artificial Intelligence. This project will span assignments 3, 4 and 5. This is the initial description received from the client. It might not be complete or unclear. Your job is to ensure full understanding of what the client wants. You can use questions, interviews, or other means to collect information from the client.
-
 ## The Motivation for This Project 
 
 Thursday night is a good day to play football with friends, right? You called your friends Zyad and Mina to call the gang and book two hours at any playground near to you. They searched more than one playground to find the best one that is the nearest, most affordable and of course available at the time you need. 
