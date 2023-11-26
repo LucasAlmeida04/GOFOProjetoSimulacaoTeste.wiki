@@ -2,12 +2,23 @@
 |-------------|-------------|-------------|
 |**Cenário 2**  | Fluxo principal  | Fluxo exceção  |
 
+# Tabela de decisão
+
+| **ID** | 1 | 2 |
+|-------------|-------------|-------------|
+|**Player invite**  | Válido  | Válido  |
+|**Player email**  | Enviado | Enviado |
+|**Team leader email**  | Enviado | Nãoo enviado|
+|**Add to team**  | Submit    | Submit    |
+|**Pós condição**  | Emails são enviados e é aguardado confirmação para criação do time   | Time não é criado  |
+
 # Fluxo Principal
 
 | **Count** | 001 |
 ---- | ----
 | **Criticidade** | Baixa |
-| **Objetos de Teste:** | Aplicação |
+| **Localizacao:** | Aplicação |
+| **Objetos de Teste:** | Criar time |
 | **Casos de Teste:** | Criar time |
 | **Pré-Condição:** | Estar logado e conta criada com a role "Player" |
 | **Procedimento:** |1. Acessar o perfil de outro "Player" > 2. Clicar no botão "Add to team". |
@@ -19,7 +30,8 @@
 | **Count** | 002 |
 ---- | ----
 | **Criticidade** | Baixa |
-| **Objetos de Teste:** | Aplicação |
+| **Localizacao:** | Aplicação |
+| **Objetos de Teste:** | Criar time |
 | **Casos de Teste:** | Falha ao criar time |
 | **Pré-Condição:** | Estar logado e conta criada com a role "Player" |
 | **Procedimento:** |1. Acessar o perfil de outro "Player" > 2. Clicar no botão "Add to team". |
