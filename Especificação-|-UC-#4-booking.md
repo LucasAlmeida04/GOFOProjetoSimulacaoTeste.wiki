@@ -13,7 +13,7 @@
 | **Actor Action** | **System Response** |
 ---- | ----
 | 1- The player choose the available playground | 2-the system check the playground if it is available |
-| 3- -the player choose the free time slot | 4-the system check the playground if it is available at this time slot. |
+| 3- the player choose the free time slot | 4-the system check the playground if it is available at this time slot. |
 | 4 –the player invite his team by emails | 4-the system will send email to them and details about the playground and the time slot |
 
 
