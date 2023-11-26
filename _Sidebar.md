@@ -22,11 +22,10 @@
 * [Especificação | UC #8 Create Team](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%237-Create-Team)
 
 **Diagramas de Sequência**
-* [Diagramas de Sequência](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagramas-de-Sequ%C3%AAncia) SEPARAR TOPICOS EM PAGINAS
-* [Add Playground]()
-* [Booking]()
-* [Create Team]()
-* [Register]()
+* [Add Playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Add-Playground)
+* [Booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Booking)
+* [Create Team](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Create-Team)
+* [Register](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Register#register)
 
 **Diagrama de Estados**
 * [For the Playground object](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Estados)
