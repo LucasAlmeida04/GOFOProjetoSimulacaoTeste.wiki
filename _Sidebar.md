@@ -22,10 +22,10 @@
 * [Especificação | UC #8 Create Team](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%237-Create-Team)
 
 **Diagramas de Sequência**
-* [Add Playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Add-Playground)
-* [Booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Booking)
-* [Create Team](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Create-Team)
-* [Register](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Register#register)
+* [Diagrama de Sequencia | Add Playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Sequencia-%7C-Add-Playground)
+* [Diagrama de Sequencia | Booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Sequencia-%7C-Booking)
+* [Diagrama de Sequencia | Create Team](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Sequencia-%7C-Create-Team)
+* [Diagrama de Sequencia | Register](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Sequencia-%7C-Register)
 
 **Diagrama de Estados**
 * [For the Playground object](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Estados)
