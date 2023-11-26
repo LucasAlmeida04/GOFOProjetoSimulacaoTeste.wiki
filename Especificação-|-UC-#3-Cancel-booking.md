@@ -13,8 +13,8 @@
 | **Actor Action** | **System Response** |
 ---- | ----
 | 1- The player asks cancel his booking | 2-system allow the player or owner of playground to edit his profile |
-| 3- -the player or owner of playground, edit his info  | 4-the system change them profile with new data |
-| 4 –after the player have changed in his profile and system approval | 4-the system change the status of playground to available |
+| 3- the player or owner of playground, edit his info  | 4- the system change them profile with new data |
+| 4– after the player have changed in his profile and system approval | 4- the system change the status of playground to available |
 
 
 ## Exceptional Scenario
