@@ -33,10 +33,10 @@
 
 **Testes de casos de uso**
 * [UC #1 Registration for the users](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Teste-UC-1)
-* [UC #2 Registration for the playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%232-Registration-for-the-playground) 
-* [UC #3 Cancel booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%233-Cancel-booking)
-* [UC #4 booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%234-booking)
-* [UC #5 ewallet](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%235-ewallet)
-* [UC #6 Search For Playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%236-Search-For-Playground)
-* [UC #7 Reporting](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%237-Reporting)
-* [UC #8 Create Team](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%237-Create-Team)
+* [UC #2 Registration for the playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Teste-UC-2) 
+* [UC #3 Cancel booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Teste-UC-3)
+* [UC #4 booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Teste-UC-4)
+* [UC #5 ewallet](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Teste-UC-5)
+* [UC #6 Search For Playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Teste-UC-6)
+* [UC #7 Reporting](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Teste-UC-7)
+* [UC #8 Create Team](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Teste-UC-8)
