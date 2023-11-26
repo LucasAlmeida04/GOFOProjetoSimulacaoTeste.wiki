@@ -22,7 +22,7 @@
 | **Criticidade** | Alta |
 | **Localizacao:** | Aplicação |
 | **Objetos de Teste:** | Cadastro de playground |
-| **Casos de Teste:** | Cadastro de playground |
+| **Casos de Teste:** | Cadastro de playground com campos preenchidos |
 | **Pré-Condição:** | Conta criada com a role "Playground Owner" |
 | **Procedimento:** | 1. Entrar na tela de cadastro de playground> 2. Inserir um valor válido para campo o "Location" > 3.  Inserir um valor válido para o campo "Size" > 4. Inserir um valor válido para campo o "Available Hours" > 5. Inserir um valor válido para o campo "Price per hour" > 6. Inserir um valor válido para o campo "Cancellation period" > 8. Clicar no botão "Send request to admin" |
 | **Resultado Esperado:** | Requisição de cadastro de playground seja enviado com sucesso ao admin |
