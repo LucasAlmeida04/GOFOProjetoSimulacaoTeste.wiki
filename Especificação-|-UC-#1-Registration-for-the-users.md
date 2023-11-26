@@ -7,7 +7,6 @@
 | **Post condition** | User Profile page |
 | **Acceptance Criteria** | **Given** I’m on the Sign-up page. **When** I fill in the “Username” and “Password” and “e-mail” and another fields with my authentication credentials and I click the Signup button. **Then** the system will create profile for me |
 
-
 ## Normal Scenario 
 
 | **Actor Action** | **System Response** |
@@ -18,7 +17,6 @@
 | 7- user Enter the number | 8- system save the data until the verification |
 | 9- user Enter the default location | 10- system save the data until the verification |
 | 11- user will click submit  | 11- system save the data |
-
 
 ## Exceptional Scenario
 
