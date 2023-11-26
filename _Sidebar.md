@@ -2,7 +2,7 @@
 * [Home](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki)
 * [Descrição](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Descri%C3%A7%C3%A3o)
 * [Equipe](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Equipe)
-* Lista de tarefas FALTA FAZER
+* [Lista de Requerimentos](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Lista-de-Requerimentos)
 
 **Diagramas**
 * [Casos de Uso](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagrama-de-Casos-de-Uso)
