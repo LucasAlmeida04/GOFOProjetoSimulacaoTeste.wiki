@@ -1,7 +1,7 @@
 |  **Cenário 1** | Fluxo principal | - |
 |-------------|-------------|-------------|
 |**Cenário 2**  | Fluxo principal  | Fluxo exceção  |
-
+|**Cenário 3**  | Fluxo principal  | Fluxo exceção  |
 
 # Fluxo Principal
 
@@ -24,3 +24,14 @@
 | **Pré-Condição:** | Estar logado e conta criada com a role "Player" |
 | **Procedimento:** | 1. Entrar na tela de "View Playground" de um playground que esteja disponivel > 2. Escolher uma data disponivel > 3.  Preencher os emails dos integrantes da sua equipe incorretamente > 4. Clica no botão "Book". |
 | **Resultado Esperado:** | Playground não seja reservado. |
+
+# Fluxo de exceção
+
+| **Count** | 003 |
+---- | ----
+| **Criticidade** | Media |
+| **Objetos de Teste:** | Aplicação |
+| **Casos de Teste:** | Reserva de playground indisponivel |
+| **Pré-Condição:** | Estar logado e conta criada com a role "Player" |
+| **Procedimento:** | 1. Entrar na tela de "View Playground" de um playground indisponível > 
+| **Resultado Esperado:** | O sistema recusa o agendamento e recomenda outro playground para agendamento. |
