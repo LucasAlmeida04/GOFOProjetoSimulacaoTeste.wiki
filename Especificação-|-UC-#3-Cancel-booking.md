@@ -21,4 +21,4 @@
 
 | **Actor Action** | **System Response** |
 ---- | ----
-| 1-player asks cancel his booking  | 2- -the system search if the period is finished the system cannot cancel or update. |
+| 1- player asks cancel his booking  | 2- the system search if the period is finished the system cannot cancel or update. |
