@@ -8,7 +8,7 @@
 |-------------|-------------|-------------|
 |**Player invite**  | Válido  | Válido  |
 |**Player email**  | Enviado | Enviado |
-|**Team leader email**  | Enviado | Nãoo enviado|
+|**Team leader email**  | Enviado | Não enviado|
 |**Add to team**  | Submit    | Submit    |
 |**Pós condição**  | Emails são enviados e é aguardado confirmação para criação do time   | Time não é criado  |
 
