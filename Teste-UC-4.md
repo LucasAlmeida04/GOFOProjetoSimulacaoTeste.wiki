@@ -1,1 +1,26 @@
-a
+|  **Cenário 1** | Fluxo principal | - |
+|-------------|-------------|-------------|
+|**Cenário 2**  | Fluxo principal  | Fluxo exceção  |
+
+
+# Fluxo Principal
+
+| **Count** | 001 |
+---- | ----
+| **Criticidade** | Alta |
+| **Objetos de Teste:** | Aplicação |
+| **Casos de Teste:** | Reserva de playground |
+| **Pré-Condição:** | Estar logado e conta criada com a role "Player" |
+| **Procedimento:** | 1. Entrar na tela de "View Playground" de um playground que esteja disponivel > 2. Escolher uma data disponivel > 3.  Preencher os emails dos integrantes da sua equipe > 4. Clica no botão "Book". |
+| **Resultado Esperado:** | Playground seja reservado com sucesso na data escolhida e usário informado que a reserva foi efetuada com sucesso. |
+
+# Fluxo de exceção
+
+| **Count** | 001 |
+---- | ----
+| **Criticidade** | Alta |
+| **Objetos de Teste:** | Aplicação |
+| **Casos de Teste:** | Reserva de playground com emails dos integrantes da equipe incorretos |
+| **Pré-Condição:** | Estar logado e conta criada com a role "Player" |
+| **Procedimento:** | 1. Entrar na tela de "View Playground" de um playground que esteja disponivel > 2. Escolher uma data disponivel > 3.  Preencher os emails dos integrantes da sua equipe incorretamente > 4. Clica no botão "Book". |
+| **Resultado Esperado:** | Playground não seja reservado e usuário informado do erro. |
