@@ -15,6 +15,7 @@
 * [Especificação | UC #1 Registration for the users](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-UC-%231-%7C-Registration-for-the-users)
 * [Especificação | UC #2 Registration for the playground](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-UC-%232-%7C-Registration-for-the-playground) 
 * [Especificação | UC #3 Cancel booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%233-Cancel-booking)
+* [Especificação | UC #4 booking](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Especificação-%7C-UC-%233-Cancel-booking)
 
 **Diagramas de Sequência**
 * [Diagramas de Sequência](https://github.com/LucasAlmeida04/GOFOProjetoSimulacaoTeste/wiki/Diagramas-de-Sequ%C3%AAncia) SEPARAR TOPICOS EM PAGINAS
